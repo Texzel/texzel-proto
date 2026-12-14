@@ -145,7 +145,7 @@ flowchart LR
 | Repository | Role | Status |
 |---|---|---|
 | texzel | The server | coming soon |
-| texzel-fw | Firmware for the wearable | coming soon |
+| [texzel-fw](https://github.com/Texzel/texzel-fw) | Firmware for the wearable | public |
 | texzel-app | The phone app | coming soon |
 | texzel-tray | The tray app for computers | coming soon |
 | [texzel-ext](https://github.com/Texzel/texzel-ext) | The extension SDK | public |
