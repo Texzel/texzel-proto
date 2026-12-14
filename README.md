@@ -4,6 +4,13 @@ JSON Schemas, byte exact test fixtures, Bluetooth tables, device profiles and Py
 
 A wearable recorder keeps audio in short segments and offers them to a relay over Bluetooth Low Energy (BLE). The two sides must agree on every message, down to the byte. The firmware is written in C and the relays in Dart and Python, so one written definition would drift. This repository is that definition. The Python models are the source, the JSON Schemas and the fixtures are generated from them, and every other repository tests against the generated files.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/protocol-dark.png">
+    <img src="docs/img/protocol-light.png" alt="A recorder talks to a phone or computer over Bluetooth Low Energy with command, event and data slots, and the phone or computer talks to the Texzel server over HTTP. texzel-proto defines every message: eight device message types and three kinds of segment." width="90%">
+  </picture>
+</p>
+
 ## Highlights
 
 * Eight device message types (capability, status, segment, policy, command, notification, report, reply) and four capture message types, each with a JSON Schema in `src/texzel_proto/schemas/`.
@@ -141,7 +148,7 @@ flowchart LR
 | texzel-fw | Firmware for the wearable | coming soon |
 | texzel-app | The phone app | coming soon |
 | texzel-tray | The tray app for computers | coming soon |
-| texzel-ext | The extension SDK | coming soon |
+| [texzel-ext](https://github.com/Texzel/texzel-ext) | The extension SDK | public |
 
 texzel-proto works alone. It needs only pydantic. You can use the schemas and fixtures to build a compatible device or relay with no other Texzel part.
 
