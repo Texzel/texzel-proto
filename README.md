@@ -146,8 +146,8 @@ flowchart LR
 |---|---|---|
 | texzel | The server | coming soon |
 | [texzel-fw](https://github.com/Texzel/texzel-fw) | Firmware for the wearable | public |
-| texzel-app | The phone app | coming soon |
-| texzel-tray | The tray app for computers | coming soon |
+| [texzel-app](https://github.com/Texzel/texzel-app) | The phone app | public |
+| [texzel-tray](https://github.com/Texzel/texzel-tray) | The tray app for computers | public |
 | [texzel-ext](https://github.com/Texzel/texzel-ext) | The extension SDK | public |
 
 texzel-proto works alone. It needs only pydantic. You can use the schemas and fixtures to build a compatible device or relay with no other Texzel part.
