@@ -7,4 +7,4 @@ The sample fixtures use made up device ids, times and names. The device profiles
 
 texzel-proto contains no code from Omi or from any earlier fork. The relay protocol is new JSON over new GATT UUIDs that Texzel owns. It was written for Texzel.
 
-Contributions are accepted under the CLA (CLA.md). The name Texzel and the logo are not open licensed and follow TRADEMARKS.md. Do not use them to name a product or a fork. The GATT base UUID of the Texzel relay belongs to Texzel, and no other product may use it.
+Contributions are accepted under the Apache License 2.0. The name Texzel and the logo are not open licensed and follow TRADEMARKS.md. Do not use them to name a product or a fork. The GATT base UUID of the Texzel relay belongs to Texzel, and no other product may use it.

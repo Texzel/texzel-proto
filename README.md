@@ -173,4 +173,4 @@ The major version equals the wire `VERSION`. A new optional field, a new fixture
 
 All of it is Apache-2.0: the schemas, the fixtures, the profiles and the Python code. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [CREDITS.md](CREDITS.md). The name Texzel and the logo follow [TRADEMARKS.md](TRADEMARKS.md).
 
-Contributions are welcome under the CLA. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CLA.md](CLA.md) first.
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
